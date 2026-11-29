@@ -50,18 +50,6 @@
       "title": "TODA LOJA 50% OFF - VEJA ALGUNS DESTAQUES"
     },
     {
-      "type": "offers-timer",
-      "max_hours": 24,
-      "start": "2026-11-29T17:12:38.207Z",
-      "end": "2026-12-01T03:01:00.861Z",
-      "offers": [
-        "67616e8ca0c96d5393d606bf",
-        "66a2b630f4e6d85ab2df7b1a",
-        "6228d9bc8bd0103c54e8ed8e",
-        "66441ac0f4e6d85ab2857036"
-      ]
-    },
-    {
       "type": "collection-shelf",
       "shuffle": false,
       "limit": 12,
