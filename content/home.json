@@ -34,10 +34,32 @@
       "shuffle": false,
       "limit": 12,
       "page": 1,
+      "collection_id": "633e053f73321213f89e19fd:collections:OS MAIS PEDIDOS DA BLACK DE VERDADE:/descontos-do-mes",
+      "sort": "views",
+      "link": "https://www.minascristais.com.br/descontos-do-mes",
+      "title": "OS MAIS PEDIDOS DA BLACK DE VERDADE MINAS CRISTAIS"
+    },
+    {
+      "type": "collection-shelf",
+      "shuffle": false,
+      "limit": 12,
+      "page": 1,
       "collection_id": "63af532b4834634f7324304d:collections:Mais Populares : Encontre sua peça aqui também!:/os-queridinhos-minas-cristais",
-      "sort": "news",
+      "sort": "sales",
       "link": "https://www.minascristais.com.br/os-queridinhos-minas-cristais",
       "title": "TODA LOJA 50% OFF - VEJA ALGUNS DESTAQUES"
+    },
+    {
+      "type": "offers-timer",
+      "max_hours": 24,
+      "start": "2026-11-29T17:12:38.207Z",
+      "end": "2026-12-01T03:01:00.861Z",
+      "offers": [
+        "67616e8ca0c96d5393d606bf",
+        "66a2b630f4e6d85ab2df7b1a",
+        "6228d9bc8bd0103c54e8ed8e",
+        "66441ac0f4e6d85ab2857036"
+      ]
     },
     {
       "type": "collection-shelf",
@@ -45,7 +67,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "620035ce7963422eeeee5ad7:categories:Anéis:/aneis/",
-      "sort": "news",
+      "sort": "offers",
       "link": "https://www.minascristais.com.br/acessorios",
       "title": "ACESSÓRIOS"
     },
@@ -55,7 +77,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "66db10f3fc4aac27a2c8e025:collections:Garimpo da Semana:/garimpo-da-semana",
-      "sort": "news",
+      "sort": "sales",
       "link": "https://www.minascristais.com.br/garimpo-da-semana",
       "title": "GARIMPO "
     },
@@ -65,7 +87,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "621747bd7963422eee191ac6:brands:Pontas Minas Cristais:/drusas-pontas-minas-cristais",
-      "sort": "news",
+      "sort": "views",
       "link": "https://www.minascristais.com.br/pontas/",
       "title": "PONTAS "
     },
@@ -75,7 +97,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "6200355a7963422eeeee5945:categories:Ovais | Bolas | Esferas:/pedrasovais/",
-      "sort": "sales",
+      "sort": "highest_price",
       "link": "https://www.minascristais.com.br/pedrasovais/",
       "title": "ESFERAS"
     },
@@ -85,7 +107,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "68c4aab1578b5f7954ab598b:categories:Banho e Cuidado Pessoal:/banho-e-cuidado-pessoal",
-      "sort": "sales",
+      "sort": "highest_price",
       "title": "IDEIAS DE PRESENTES",
       "link": "https://www.minascristais.com.br/presentes-e-kits"
     },
@@ -95,7 +117,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "6211c7147963422eee0ef584:brands:Kits de Pedras Minas Cristais:/kitspedras-esotericas",
-      "sort": "offers",
+      "sort": "highest_price",
       "link": "https://www.minascristais.com.br/kitspedras-esotericas",
       "title": "KITS DE CRISTAIS"
     },
@@ -105,7 +127,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "621195a47963422eee0ec720:categories:Bandejas:/bandejas-tabuas-cristais",
-      "sort": "sales",
+      "sort": "offers",
       "link": "https://www.minascristais.com.br/mesa-posta",
       "title": "MESA POSTA"
     },
