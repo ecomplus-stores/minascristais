@@ -3,41 +3,10 @@
   "meta_description": "Minas Cristais SWX - Loja de Pedras e Cristais no Varejo e Atacado envio para Todo Brasil e Exterior. LojasFísicas: Sete Lagoas, Curvelo e BH. Pronta Entrega.",
   "sections": [
     {
-      "type": "banner-slider",
-      "autoplay": 9000,
-      "full_width": true,
-      "slides": [
-        {
-          "start": "2026-11-23T04:13:18.878Z",
-          "end": "",
-          "img": "/img/uploads/slidebf23.png",
-          "link": "https://www.minascristais.com.br/os-queridinhos-minas-cristais",
-          "mobile_img": "/img/uploads/slidebf23m.png"
-        },
-        {
-          "start": "",
-          "end": "",
-          "img": "/img/uploads/slidebf23.png",
-          "mobile_img": "/img/uploads/slidebf23m.png",
-          "link": "https://www.minascristais.com.br/garimpo-da-semana"
-        }
-      ]
-    },
-    {
       "type": "brands-carousel",
       "limit": 24,
       "offset": 0,
       "sort": null
-    },
-    {
-      "type": "collection-shelf",
-      "shuffle": false,
-      "limit": 12,
-      "page": 1,
-      "collection_id": "633e053f73321213f89e19fd:collections:OS MAIS PEDIDOS DA BLACK DE VERDADE:/descontos-do-mes",
-      "sort": "sales",
-      "title": "ÚLTIMAS HORAS",
-      "link": "https://www.minascristais.com.br/descontos-do-mes"
     },
     {
       "type": "collection-shelf",
@@ -58,11 +27,6 @@
       "sort": "news",
       "link": "https://www.minascristais.com.br/os-queridinhos-minas-cristais",
       "title": "DESTAQUES"
-    },
-    {
-      "type": "dynamic-showcase",
-      "load_more": false,
-      "sort": "offers"
     },
     {
       "type": "info-bar",
