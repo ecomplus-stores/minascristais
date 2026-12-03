@@ -3,6 +3,21 @@
   "meta_description": "Minas Cristais SWX - Loja de Pedras e Cristais no Varejo e Atacado envio para Todo Brasil e Exterior. LojasFísicas: Sete Lagoas, Curvelo e BH. Pronta Entrega.",
   "sections": [
     {
+      "type": "banner-slider",
+      "autoplay": 9000,
+      "full_width": false,
+      "slides": [
+        {
+          "start": "",
+          "end": "",
+          "img": "/img/uploads/natal-26_d.png",
+          "mobile_img": "/img/uploads/natal-26_m.png",
+          "link": "https://www.minascristais.com.br/pecas-presentes-minas-cristais",
+          "alt": "Presentes de Natal com Propósito e Energia"
+        }
+      ]
+    },
+    {
       "type": "brands-carousel",
       "limit": 24,
       "offset": 0,
