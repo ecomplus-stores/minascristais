@@ -29,7 +29,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "63af532b4834634f7324304d:collections:Mais Populares : Encontre sua peça aqui também!:/os-queridinhos-minas-cristais",
-      "sort": "sales",
+      "sort": "views",
       "link": "https://www.minascristais.com.br/os-queridinhos-minas-cristais",
       "title": "DESTAQUES DA SEMANA"
     },
@@ -39,7 +39,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "66db10f3fc4aac27a2c8e025:collections:Garimpo da Semana:/garimpo-da-semana",
-      "sort": "news",
+      "sort": "views",
       "link": "https://www.minascristais.com.br/garimpo-da-semana",
       "title": "GARIMPO DA SEMANA"
     },
@@ -49,7 +49,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "690a2b42578b5f7954e7ab3e:collections:Jaspes e Calcitas: A Estrutura para seus Novos Começos:/jaspes-calcitas",
-      "sort": "views",
+      "sort": "news",
       "link": "https://www.minascristais.com.br/jaspes-calcitas",
       "title": "JASPES E CALCITAS PARA NOVOS RECOMEÇOS"
     },
@@ -59,7 +59,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "639b494a4834634f73129e6d:collections:Presentes Especiais:/pecas-presentes-minas-cristais",
-      "sort": "sales",
+      "sort": "news",
       "title": "Presentes de Natal com significado!",
       "link": "https://www.minascristais.com.br/pecas-presentes-minas-cristais"
     },
@@ -69,7 +69,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "68f776a1578b5f7954d62e89:collections:7 Cristais de Alta Frequência e Conexão Celestial:/7-cristais-alta-frequencia-conexao-celestial",
-      "sort": "views",
+      "sort": "news",
       "link": "https://www.minascristais.com.br/7-cristais-alta-frequencia-conexao-celestial",
       "title": "7 Cristais de Alta Frequência e Conexão Celestial"
     },
@@ -78,9 +78,10 @@
       "shuffle": false,
       "limit": 12,
       "page": 1,
-      "collection_id": "620035617963422eeeee5971:categories:♢ Colecionáveis e Raridades:/pedras-de-colecao/",
-      "sort": "highest_price",
-      "link": "https://www.minascristais.com.br/pedras-de-colecao/"
+      "collection_id": "6204b09d7963422eeef79f9b:categories:Mesa Posta:/mesa-posta",
+      "sort": "news",
+      "link": "https://www.minascristais.com.br/presentes-e-kits#a-mesa-posta",
+      "title": "MESA POSTA - NATAL & ANO NOVO"
     },
     {
       "type": "collection-shelf",
@@ -90,7 +91,7 @@
       "collection_id": "633774fc73321213f896669c:collections:Atacado Semana Destaque:/desconto-especial-atacado",
       "link": "https://www.minascristais.com.br/pages/atacado-minas-cristais-pedras-cristais-compre-online",
       "title": "ATACADO, saiba mais",
-      "sort": "sales"
+      "sort": "views"
     },
     {
       "type": "responsive-banner",
