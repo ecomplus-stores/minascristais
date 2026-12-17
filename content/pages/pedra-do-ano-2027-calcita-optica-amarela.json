@@ -41,7 +41,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "6200359f7963422eeeee5a3c:categories:Sodalita:/sodalita/",
-      "sort": "sales",
+      "sort": "news",
       "title": "junto com a Sodalita: Direção, planejamento e foco (ideal para Marte Retrógrado).",
       "link": "https://www.minascristais.com.br/sodalita/"
     },
@@ -51,7 +51,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "6200356b7963422eeeee5997:categories:Amazonita:/amazonita",
-      "sort": "sales",
+      "sort": "news",
       "title": "junto com a Amazonita: Adaptação a novos trabalhos, projetos e memória.",
       "link": "https://www.minascristais.com.br/amazonita"
     },
@@ -61,7 +61,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "620035987963422eeeee5a26:categories:Pirita:/pirita/",
-      "sort": "sales",
+      "sort": "news",
       "title": "junto com a Pirita: Foco total em prosperidade.",
       "link": "https://www.minascristais.com.br/pirita/"
     },
@@ -80,7 +80,7 @@
       "shuffle": false,
       "limit": 12,
       "page": 1,
-      "sort": "views",
+      "sort": "news",
       "title": "Dica extra: Mantenha alecrim no ambiente para sustentar a energia em alta.",
       "collection_id": "6b234819568e8331257333b9:collections:Alecrim para Energia em Alta: Incensos, Velas e Essências:/alecrim-para-energia-em-alta-incensos-velas-e-essencias",
       "link": "https://www.minascristais.com.br/alecrim-para-energia-em-alta-incensos-velas-e-essencias"
@@ -95,7 +95,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "6b234aea568e8331257333fa:collections:Ano do Sol 2027: Pedras Solares:/no-do-sol-2027-pedras-solares",
-      "sort": "sales",
+      "sort": "news",
       "link": "https://www.minascristais.com.br/no-do-sol-2027-pedras-solares",
       "title": "Pedras do Ano do Sol 2027: Cristais Solares para Brilhar"
     },
@@ -109,7 +109,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "6b234d7d568e833125733456:collections:Cristais da Numerologia e Cores de 2027:/cristais-da-numerologia-e-cores-de-2027",
-      "sort": "sales",
+      "sort": "news",
       "title": "Numerologia 2027 e Cores do Ano: Cristais do Ano 2 e Mestre 11",
       "link": "https://www.minascristais.com.br/cristais-da-numerologia-e-cores-de-2027"
     },
