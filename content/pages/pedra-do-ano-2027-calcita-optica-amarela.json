@@ -81,15 +81,37 @@
       "limit": 12,
       "page": 1,
       "sort": "views",
-      "title": "Dica extra: Mantenha alecrim no ambiente para sustentar a energia em alta."
+      "title": "Dica extra: Mantenha alecrim no ambiente para sustentar a energia em alta.",
+      "collection_id": "6b234819568e8331257333b9:collections:Alecrim para Energia em Alta: Incensos, Velas e Essências:/alecrim-para-energia-em-alta-incensos-velas-e-essencias",
+      "link": "https://www.minascristais.com.br/alecrim-para-energia-em-alta-incensos-velas-e-essencias"
     },
     {
       "type": "custom-html",
       "html": "<section>\n  <h2>Planeta Regente de 2027: O Ano do Sol</h2>\n  <p>Pelo ciclo tradicional dos regentes anuais, o Sol assume 2027 trazendo luz para tudo o que estava oculto ou indeciso. É um ano de visibilidade, autenticidade e fortalecimento da autoestima — reforçado por trânsitos solares intensos, como Júpiter em Leão no primeiro semestre.</p>\n  <ul>\n    <li><strong>Como potencializar com cristais:</strong> além da <strong>Calcita Óptica Amarela</strong>, aposte nas pedras solares que sustentam essa vibração — <strong>Citrino</strong> para prosperidade, <strong>Pirita</strong> para foco nos negócios, <strong>Pedra do Sol</strong> para vitalidade e <strong>Olho de Tigre</strong> para firmeza nas escolhas.</li>\n  </ul>\n</section>"
     },
     {
+      "type": "collection-shelf",
+      "shuffle": false,
+      "limit": 12,
+      "page": 1,
+      "collection_id": "6b234aea568e8331257333fa:collections:Ano do Sol 2027: Pedras Solares:/no-do-sol-2027-pedras-solares",
+      "sort": "sales",
+      "link": "https://www.minascristais.com.br/no-do-sol-2027-pedras-solares",
+      "title": "Pedras do Ano do Sol 2027: Cristais Solares para Brilhar"
+    },
+    {
       "type": "custom-html",
       "html": "<section>\n  <h2>Numerologia 2027 (Ano 2 e Mestre 11) e as Cores do Ano</h2>\n  <p>A soma de 2027 resulta no <strong>Número Mestre 11</strong> (espiritualidade, intuição e inspiração), que se reduz ao <strong>Ano Universal 2</strong> (parcerias, sensibilidade e construção conjunta).</p>\n  <ul>\n    <li><strong>Laranja (Cor principal da Numerologia) e Branco (Mestre 11):</strong> o laranja estimula trocas saudáveis e criatividade, enquanto o branco traz clareza e paz. Combine sua <strong>Calcita Óptica</strong> com <strong>Cornalina</strong>, <strong>Calcita Laranja</strong>, <strong>Quartzo Cristal</strong> ou <strong>Selenita</strong>.</li>\n    <li><strong>Aqua Splash (Cor do Ano Pantone 2027):</strong> o tom azul-esverdeado límpido eleito pela Pantone traz o frescor necessário para equilibrar o calor solar do ano. Nos cristais, essa frequência vibra na <strong>Água-Marinha</strong> e na <strong>Amazonita</strong>, ideais para comunicação serena e alívio de tensões.</li>\n  </ul>\n</section>"
+    },
+    {
+      "type": "collection-shelf",
+      "shuffle": false,
+      "limit": 12,
+      "page": 1,
+      "collection_id": "6b234d7d568e833125733456:collections:Cristais da Numerologia e Cores de 2027:/cristais-da-numerologia-e-cores-de-2027",
+      "sort": "sales",
+      "title": "Numerologia 2027 e Cores do Ano: Cristais do Ano 2 e Mestre 11",
+      "link": "https://www.minascristais.com.br/cristais-da-numerologia-e-cores-de-2027"
     },
     {
       "type": "custom-html",
