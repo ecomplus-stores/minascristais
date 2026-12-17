@@ -8,6 +8,14 @@
       "full_width": true,
       "slides": [
         {
+          "start": "2026-12-17T03:24:05.494Z",
+          "end": "",
+          "img": "/img/uploads/calcita-optica-amarela-pedra-2027.png",
+          "link": "https://www.minascristais.com.br/pages/pedra-do-ano-2027-calcita-optica-amarela",
+          "mobile_img": "/img/uploads/calcita-optica-amarela-pedra-2027-m.png",
+          "alt": "Pedra do Ano 2027: Calcita Óptica Amarela"
+        },
+        {
           "start": "",
           "end": "",
           "img": "/img/uploads/natal-26_d.png",
@@ -29,7 +37,7 @@
       "limit": 12,
       "page": 1,
       "collection_id": "63af532b4834634f7324304d:collections:Mais Populares : Encontre sua peça aqui também!:/os-queridinhos-minas-cristais",
-      "sort": "slug",
+      "sort": "news",
       "link": "https://www.minascristais.com.br/os-queridinhos-minas-cristais",
       "title": "DESTAQUES DA SEMANA"
     },
